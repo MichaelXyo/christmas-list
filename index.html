@@ -72,6 +72,10 @@ nav.bar{position:sticky;top:0;z-index:20;margin:12px -16px 4px;padding:8px 10px 
 .buy{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;min-height:60px;border-radius:16px;background:linear-gradient(180deg,#d7343a,var(--red2));color:#fff;text-decoration:none;font-weight:900;font-size:1.25rem;box-shadow:0 4px 0 #6e1216;-webkit-tap-highlight-color:transparent}
 .buy:active{transform:translateY(2px);box-shadow:0 2px 0 #6e1216}
 .buy-at{font-weight:700;opacity:.95;font-size:1rem}
+.explist{list-style:none;margin:0;padding:6px 18px;background:var(--cream);color:var(--ink);border-radius:24px;box-shadow:0 10px 26px rgba(0,0,0,.32)}
+.explist li{position:relative;padding:14px 4px 14px 34px;font-size:1.22rem;font-weight:800;border-bottom:1px solid #eadfc8}
+.explist li:last-child{border-bottom:0}
+.explist li::before{content:"★";position:absolute;left:4px;top:14px;color:var(--red)}
 footer{position:relative;z-index:2;text-align:center;padding:30px 18px 44px;color:#b9d3c6;font-size:.92rem}
 footer .star{color:var(--gold)}
 </style>
@@ -208,19 +212,8 @@ footer .star{color:var(--gold)}
 </section>
 <section class="cat" id="experiences">
   <h2><span class="ico" aria-hidden="true">🎯</span> <span class="en">Experiences</span><span class="es" lang="es">Experiencias</span></h2>
-  <div class="grid">
-<article class="card">
-  <div class="photo"><img src="images/gunrange.jpg" alt="Range day at Kiwi&#x27;s Custom Guns" loading="lazy" decoding="async"></div>
-  <div class="body">
-    <div class="tags"></div>
-    <h3 class="name">Range day at Kiwi&#x27;s Custom Guns</h3>
-    <p class="price"><span class="en">Gift cards available</span><span class="es" lang="es">Tarjetas de regalo disponibles</span> <span class="store">· Riverbank, CA</span></p>
-    <p class="desc"><span class="en">An indoor shooting range about 20 minutes from Waterford, with five 25-yard lanes. Kiwi&#x27;s Custom Guns sells gift cards. Lane time is $25 per hour (includes eye and ear protection and a target); gun rental is $20.</span><span class="es" lang="es">Un campo de tiro bajo techo a unos 20 minutos de Waterford, con cinco carriles de 25 yardas. Kiwi&#x27;s Custom Guns vende tarjetas de regalo. El carril cuesta $25 por hora (incluye protección para ojos y oídos y un blanco); la renta de un arma cuesta $20.</span></p>
-    
-    <a class="buy" href="https://www.kiwiscustomguns.com/services-2" target="_blank" rel="noopener noreferrer"><span class="en">See gift cards</span><span class="es" lang="es">Ver tarjetas de regalo</span><span class="buy-at"> <span class="en"></span><span class="es" lang="es"></span></span> <span aria-hidden="true">›</span></a>
-  </div>
-</article>
-  </div>
+  <ul class="explist"><li><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></li>
+  </ul>
 </section>
  </main>
 </div>
