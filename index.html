@@ -72,21 +72,11 @@ nav.bar{position:sticky;top:0;z-index:20;margin:12px -16px 4px;padding:8px 10px 
 .buy{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;min-height:60px;border-radius:16px;background:linear-gradient(180deg,#d7343a,var(--red2));color:#fff;text-decoration:none;font-weight:900;font-size:1.25rem;box-shadow:0 4px 0 #6e1216;-webkit-tap-highlight-color:transparent}
 .buy:active{transform:translateY(2px);box-shadow:0 2px 0 #6e1216}
 .buy-at{font-weight:700;opacity:.95;font-size:1rem}
-.explist{list-style:none;margin:0;padding:6px 18px;background:var(--cream);color:var(--ink);border-radius:24px;box-shadow:0 10px 26px rgba(0,0,0,.32)}
-.explist li{position:relative;padding:14px 4px 14px 34px;font-size:1.22rem;font-weight:800;border-bottom:1px solid #eadfc8}
-.explist li:last-child{border-bottom:0}
-.explist li::before{content:"★";position:absolute;left:4px;top:14px;color:var(--red)}
-.note.letter{padding:18px 16px 14px}
-.letterlist{list-style:none;counter-reset:ll;margin:6px 0 0;padding:0}
-.letterlist li{counter-increment:ll;border-bottom:1px dashed #e2d3b3}
+.letterlist{list-style:none;margin:10px 0 4px;padding:0}
+.letterlist li{position:relative;padding:9px 4px 9px 34px;border-bottom:1px dashed #e2d3b3;color:var(--ink);font-weight:700;font-size:1.15rem;line-height:1.35}
 .letterlist li:last-child{border-bottom:0}
-.letterlist a{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 4px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.12rem;line-height:1.3;border-radius:12px;-webkit-tap-highlight-color:transparent}
-.letterlist a::before{content:counter(ll) ".";flex:0 0 1.7em;text-align:right;color:var(--red);font-weight:900;font-family:Georgia,serif}
-.letterlist a .lt{flex:1}
-.letterlist a .go{color:var(--green);font-weight:900;font-size:1.4rem;opacity:.7}
-.letterlist a:active{background:#fde9c9}
-.letterlist a:focus-visible{outline:3px solid var(--green);outline-offset:1px}
-.note .hint{margin:10px 0 0;font-size:.92rem;color:var(--muted);text-align:center}
+.letterlist li::before{content:"★";position:absolute;left:6px;top:9px;color:var(--red)}
+.gifts-h{font-family:Georgia,serif;font-size:1.9rem;line-height:1.15;margin:30px 0 0;display:flex;gap:10px;align-items:center;justify-content:center;color:#fff}
 .card{scroll-margin-top:84px}
 footer{position:relative;z-index:2;text-align:center;padding:30px 18px 44px;color:#b9d3c6;font-size:.92rem}
 footer .star{color:var(--gold)}
@@ -105,21 +95,21 @@ footer .star{color:var(--gold)}
   </div>
   <div class="note letter">
    <p class="hi"><span class="en">Hi! Here's my Christmas list 🎄</span><span class="es" lang="es">¡Hola! Aquí está mi lista de Navidad 🎄</span></p>
-   <ol class="letterlist"><li><a href="#gift-lightstick"><span class="lt"><span class="en">NewJeans lightstick</span><span class="es" lang="es">Lightstick de NewJeans</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-hoodie"><span class="lt"><span class="en">KPOP bunny zipper hoodie</span><span class="es" lang="es">Sudadera con cierre de conejito KPOP</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-jersey"><span class="lt"><span class="en">Arsenal home jersey</span><span class="es" lang="es">Camiseta del Arsenal de local</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-pc"><span class="lt"><span class="en">ASUS TUF gaming PC</span><span class="es" lang="es">PC gamer ASUS TUF</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-walkingpad"><span class="lt"><span class="en">Under-desk walking pad</span><span class="es" lang="es">Caminadora para debajo del escritorio</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-monster"><span class="lt"><span class="en">White Monster 15-pack</span><span class="es" lang="es">Monster blanco (paquete de 15)</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#gift-tesla"><span class="lt"><span class="en">Tesla Model 3</span><span class="es" lang="es">Tesla Model 3</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#experiences"><span class="lt"><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></span><span class="go" aria-hidden="true">›</span></a></li><li><a href="#experiences"><span class="lt"><span class="en">Watch a movie</span><span class="es" lang="es">Ver una película</span></span><span class="go" aria-hidden="true">›</span></a></li></ol>
-   <p class="hint"><span class="en">Tap any line to see the details.</span><span class="es" lang="es">Toca cualquier línea para ver los detalles.</span></p>
+   <ul class="letterlist"><li><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></li><li><span class="en">Watch a movie</span><span class="es" lang="es">Ver una película</span></li><li><span class="en">Black hoodies</span><span class="es" lang="es">Sudaderas negras</span></li><li><span class="en">Black sweatpants or joggers</span><span class="es" lang="es">Pantalones deportivos negros</span></li><li><span class="en">Anime merch (Slime / Tensura)</span><span class="es" lang="es">Artículos de anime (Slime / Tensura)</span></li><li><span class="en">Steam or Google Play gift cards</span><span class="es" lang="es">Tarjetas de regalo de Steam o Google Play</span></li><li><span class="en">Cologne</span><span class="es" lang="es">Colonia</span></li><li><span class="en">Wireless earbuds</span><span class="es" lang="es">Audífonos inalámbricos</span></li><li><span class="en">Comfy socks</span><span class="es" lang="es">Calcetines cómodos</span></li><li><span class="en">Arsenal gear</span><span class="es" lang="es">Artículos del Arsenal</span></li><li><span class="en">Snacks and Monster energy drinks</span><span class="es" lang="es">Botanas y bebidas Monster</span></li></ul>
   </div>
   <span class="asof"><span class="en">Prices as of Dec 8, 2026</span><span class="es" lang="es">Precios al 8 de diciembre de 2026</span></span>
  </header>
  <nav class="bar" aria-label="Categories / Categorías">
-  <div class="chips"><a class="chip" href="#newjeans" data-target="newjeans"><span aria-hidden="true">🐰</span> <span class="en">NewJeans</span><span class="es" lang="es">NewJeans</span></a><a class="chip" href="#arsenal" data-target="arsenal"><span aria-hidden="true">⚽</span> <span class="en">Arsenal</span><span class="es" lang="es">Arsenal</span></a><a class="chip" href="#gaming" data-target="gaming"><span aria-hidden="true">🎮</span> <span class="en">Gaming</span><span class="es" lang="es">Videojuegos</span></a><a class="chip" href="#fitness" data-target="fitness"><span aria-hidden="true">🏃</span> <span class="en">Home &amp; Fitness</span><span class="es" lang="es">Casa y ejercicio</span></a><a class="chip" href="#stuffers" data-target="stuffers"><span aria-hidden="true">🧦</span> <span class="en">Stocking Stuffer</span><span class="es" lang="es">Detalle para la media</span></a><a class="chip" href="#tesla" data-target="tesla"><span aria-hidden="true">🚗</span> <span class="en">Just for Fun</span><span class="es" lang="es">Diversión</span></a><a class="chip" href="#experiences" data-target="experiences"><span aria-hidden="true">🎯</span> <span class="en">Experiences</span><span class="es" lang="es">Experiencias</span></a></div>
+  <div class="chips"><a class="chip" href="#newjeans" data-target="newjeans"><span aria-hidden="true">🐰</span> <span class="en">NewJeans</span><span class="es" lang="es">NewJeans</span></a><a class="chip" href="#arsenal" data-target="arsenal"><span aria-hidden="true">⚽</span> <span class="en">Arsenal</span><span class="es" lang="es">Arsenal</span></a><a class="chip" href="#gaming" data-target="gaming"><span aria-hidden="true">🎮</span> <span class="en">Gaming</span><span class="es" lang="es">Videojuegos</span></a><a class="chip" href="#fitness" data-target="fitness"><span aria-hidden="true">🏃</span> <span class="en">Home &amp; Fitness</span><span class="es" lang="es">Casa y ejercicio</span></a><a class="chip" href="#stuffers" data-target="stuffers"><span aria-hidden="true">🧦</span> <span class="en">Stocking Stuffer</span><span class="es" lang="es">Detalle para la media</span></a><a class="chip" href="#tesla" data-target="tesla"><span aria-hidden="true">🚗</span> <span class="en">Just for Fun</span><span class="es" lang="es">Diversión</span></a></div>
   <div class="mini" role="group" aria-label="Language / Idioma"><button type="button" data-setlang="en" aria-pressed="true">EN</button><button type="button" data-setlang="es" aria-pressed="false">ES</button></div>
  </nav>
  <main>
+ <h2 class="gifts-h"><span aria-hidden="true">🎁</span> <span class="en">Gift ideas</span><span class="es" lang="es">Ideas de regalo</span></h2>
 <section class="cat" id="newjeans">
   <h2><span class="ico" aria-hidden="true">🐰</span> <span class="en">NewJeans</span><span class="es" lang="es">NewJeans (grupo de K‑pop)</span></h2>
   <div class="grid">
 <article class="card" id="gift-lightstick">
-  <div class="photo"><img src="images/lightstick.jpg" alt="NEWJEANS Official Light Stick New Jeans" decoding="async"></div>
+  <div class="photo"><img src="images/lightstick.jpg" alt="NEWJEANS Official Light Stick New Jeans" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"></div>
     <h3 class="name">NEWJEANS Official Light Stick New Jeans</h3>
@@ -130,7 +120,7 @@ footer .star{color:var(--gold)}
   </div>
 </article>
 <article class="card" id="gift-hoodie">
-  <div class="photo"><img src="images/hoodie.jpg" alt="KPOP Bunny Zipper Hoodie Sweatshirt" decoding="async"></div>
+  <div class="photo"><img src="images/hoodie.jpg" alt="KPOP Bunny Zipper Hoodie Sweatshirt" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"><span class="tag size">📏 <span class="en">Size: ask Michael</span><span class="es" lang="es">Talla: pregúntenle a Michael</span></span></div>
     <h3 class="name">KPOP Bunny Zipper Hoodie Sweatshirt</h3>
@@ -146,7 +136,7 @@ footer .star{color:var(--gold)}
   <h2><span class="ico" aria-hidden="true">⚽</span> <span class="en">Arsenal FC</span><span class="es" lang="es">Arsenal FC (fútbol)</span></h2>
   <div class="grid">
 <article class="card" id="gift-jersey">
-  <div class="photo"><img src="images/jersey.jpg" alt="adidas 2025-26 Arsenal Men&#x27;s Stadium Home Soccer Jersey" decoding="async"></div>
+  <div class="photo"><img src="images/jersey.jpg" alt="adidas 2025-26 Arsenal Men&#x27;s Stadium Home Soccer Jersey" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"><span class="tag size">📏 <span class="en">Size: ask Michael</span><span class="es" lang="es">Talla: pregúntenle a Michael</span></span></div>
     <h3 class="name">adidas 2025-26 Arsenal Men&#x27;s Stadium Home Soccer Jersey</h3>
@@ -162,7 +152,7 @@ footer .star{color:var(--gold)}
   <h2><span class="ico" aria-hidden="true">🎮</span> <span class="en">Gaming</span><span class="es" lang="es">Videojuegos</span></h2>
   <div class="grid">
 <article class="card" id="gift-pc">
-  <div class="photo"><img src="images/pc.jpg" alt="ASUS TUF T700 (2026) Gaming Desktop PC, Intel® Ultra 9 275HX NVIDIA® GeForce RTX™ 5060Ti, 1TB M.2 NVMe™ PCIe® 4 SSD, 16GB DDR5 RAM T700TL-WS965Ti" decoding="async"></div>
+  <div class="photo"><img src="images/pc.jpg" alt="ASUS TUF T700 (2026) Gaming Desktop PC, Intel® Ultra 9 275HX NVIDIA® GeForce RTX™ 5060Ti, 1TB M.2 NVMe™ PCIe® 4 SSD, 16GB DDR5 RAM T700TL-WS965Ti" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"><span class="tag group">🎁 <span class="en">Group gift</span><span class="es" lang="es">Regalo en grupo</span></span></div>
     <h3 class="name">ASUS TUF T700 (2026) Gaming Desktop PC, Intel® Ultra 9 275HX NVIDIA® GeForce RTX™ 5060Ti, 1TB M.2 NVMe™ PCIe® 4 SSD, 16GB DDR5 RAM T700TL-WS965Ti</h3>
@@ -178,7 +168,7 @@ footer .star{color:var(--gold)}
   <h2><span class="ico" aria-hidden="true">🏃</span> <span class="en">Home &amp; Fitness</span><span class="es" lang="es">Casa y ejercicio</span></h2>
   <div class="grid">
 <article class="card" id="gift-walkingpad">
-  <div class="photo"><img src="images/walkingpad.jpg" alt="UREVO Smart Walking Pad, Compact Under Desk Treadmill" decoding="async"></div>
+  <div class="photo"><img src="images/walkingpad.jpg" alt="UREVO Smart Walking Pad, Compact Under Desk Treadmill" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"></div>
     <h3 class="name">UREVO Smart Walking Pad, Compact Under Desk Treadmill</h3>
@@ -194,7 +184,7 @@ footer .star{color:var(--gold)}
   <h2><span class="ico" aria-hidden="true">🧦</span> <span class="en">Stocking Stuffer</span><span class="es" lang="es">Detalle para la media</span></h2>
   <div class="grid">
 <article class="card" id="gift-monster">
-  <div class="photo"><img src="images/monster.jpg" alt="Monster Energy Zero Ultra (White Monster), 15-pack, 16 oz" decoding="async"></div>
+  <div class="photo"><img src="images/monster.jpg" alt="Monster Energy Zero Ultra (White Monster), 15-pack, 16 oz" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"></div>
     <h3 class="name">Monster Energy Zero Ultra (White Monster), 15-pack, 16 oz</h3>
@@ -210,7 +200,7 @@ footer .star{color:var(--gold)}
   <h2><span class="ico" aria-hidden="true">🚗</span> <span class="en">Just for Fun</span><span class="es" lang="es">Solo por diversión</span></h2>
   <div class="grid">
 <article class="card" id="gift-tesla">
-  <div class="photo"><img src="images/tesla.jpg" alt="Tesla Model 3" decoding="async"></div>
+  <div class="photo"><img src="images/tesla.jpg" alt="Tesla Model 3" loading="lazy" decoding="async"></div>
   <div class="body">
     <div class="tags"></div>
     <h3 class="name">Tesla Model 3</h3>
@@ -221,11 +211,6 @@ footer .star{color:var(--gold)}
   </div>
 </article>
   </div>
-</section>
-<section class="cat" id="experiences">
-  <h2><span class="ico" aria-hidden="true">🎯</span> <span class="en">Experiences</span><span class="es" lang="es">Experiencias</span></h2>
-  <ul class="explist"><li><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></li><li><span class="en">Watch a movie</span><span class="es" lang="es">Ver una película</span></li>
-  </ul>
 </section>
  </main>
 </div>
