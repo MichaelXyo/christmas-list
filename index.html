@@ -85,6 +85,19 @@ nav.bar{position:sticky;top:0;z-index:20;margin:12px -16px 4px;padding:8px 10px 
 .card{scroll-margin-top:84px}
 footer{position:relative;z-index:2;text-align:center;padding:30px 18px 44px;color:#b9d3c6;font-size:.92rem}
 footer .star{color:var(--gold)}
+.swatches{display:inline-flex;gap:2px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.swatch{width:38px;height:38px;padding:0;border:0;background:transparent;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.swatch .dot{display:block;width:24px;height:24px;border-radius:50%;background:var(--dot);border:2px solid #fff;box-shadow:0 0 0 1.5px #8a7a5a,0 1px 3px rgba(0,0,0,.35)}
+.swatch:active .dot{transform:scale(.9)}
+.swatch:focus-visible{outline:3px solid var(--gold);outline-offset:0}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:18px}
+.lb[hidden]{display:none}
+.lb-card{position:relative;background:var(--cream);color:var(--ink);border-radius:22px;padding:18px 16px 16px;width:min(92vw,420px);max-height:92vh;overflow:auto;box-shadow:0 14px 40px rgba(0,0,0,.5);text-align:center;border:3px solid var(--gold)}
+.lb-x{position:absolute;top:8px;right:8px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#222;font-size:1.35rem;font-weight:800;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);z-index:2}
+.lb-img{display:block;width:100%;height:auto;max-height:62vh;object-fit:contain;border-radius:14px;background:#f4f1ea;margin:0 auto}
+.lb-img[hidden],.lb-color span[hidden]{display:none}
+.lb-color{margin:12px 0 2px;font-size:1.25rem;font-weight:800;line-height:1.3}
+.lb-size{display:inline-block;margin:6px 0 0;padding:5px 14px;background:#efe6ff;color:#4b2b94;border-radius:999px;font-weight:800;font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -101,7 +114,7 @@ footer .star{color:var(--gold)}
   <div class="note letter">
    <p class="hi"><span class="en">Hi! Here's my Christmas list 🎄</span><span class="es" lang="es">¡Hola! Aquí está mi lista de Navidad 🎄</span></p>
    <p class="sizenote">📏 <span class="en">Tops: M · Bottoms: S</span><span class="es" lang="es">Camisas/sudaderas: M · Pantalones: S</span></p>
-   <ul class="letterlist"><li><span class="en">Black hoodies (M)</span><span class="es" lang="es">Sudaderas negras (M)</span></li><li><span class="en">Black sweatpants or joggers (S)</span><span class="es" lang="es">Pantalones deportivos negros (S)</span></li><li><span class="en">Anime merch (Slime / Tensura)</span><span class="es" lang="es">Artículos de anime (Slime / Tensura)</span></li><li><span class="en">Steam or Google Play gift cards</span><span class="es" lang="es">Tarjetas de regalo de Steam o Google Play</span></li><li><span class="en">Cologne</span><span class="es" lang="es">Colonia</span></li><li><span class="en">Wireless earbuds</span><span class="es" lang="es">Audífonos inalámbricos</span></li><li><span class="en">Comfy socks</span><span class="es" lang="es">Calcetines cómodos</span></li><li><span class="en">Arsenal gear</span><span class="es" lang="es">Artículos del Arsenal</span></li><li><span class="en">Snacks and Monster energy drinks</span><span class="es" lang="es">Botanas y bebidas Monster</span></li></ul>
+   <ul class="letterlist"><li><span class="en">Hoodies (M)</span><span class="es" lang="es">Sudaderas (M)</span><span class="swatches" role="group" aria-label="Hoodie colors / Colores de sudadera"><button type="button" class="swatch" data-color="black" style="--dot:#1a1a1a" aria-haspopup="dialog" aria-label="See the Black hoodie"><span class="dot" aria-hidden="true"></span></button><button type="button" class="swatch" data-color="tan" style="--dot:#af9c8c" aria-haspopup="dialog" aria-label="See the Tan / Beige (Essentials &#x27;Desert Sand&#x27;) hoodie"><span class="dot" aria-hidden="true"></span></button><button type="button" class="swatch" data-color="olive" style="--dot:#5f5432" aria-haspopup="dialog" aria-label="See the Olive green (Essentials &#x27;Olive&#x27;) hoodie"><span class="dot" aria-hidden="true"></span></button></span></li><li><span class="en">Black sweatpants or joggers (S)</span><span class="es" lang="es">Pantalones deportivos negros (S)</span></li><li><span class="en">Anime merch (Slime / Tensura)</span><span class="es" lang="es">Artículos de anime (Slime / Tensura)</span></li><li><span class="en">Steam or Google Play gift cards</span><span class="es" lang="es">Tarjetas de regalo de Steam o Google Play</span></li><li><span class="en">Cologne</span><span class="es" lang="es">Colonia</span></li><li><span class="en">Wireless earbuds</span><span class="es" lang="es">Audífonos inalámbricos</span></li><li><span class="en">Comfy socks</span><span class="es" lang="es">Calcetines cómodos</span></li><li><span class="en">Arsenal gear</span><span class="es" lang="es">Artículos del Arsenal</span></li><li><span class="en">Snacks and Monster energy drinks</span><span class="es" lang="es">Botanas y bebidas Monster</span></li></ul>
   </div>
   <span class="asof"><span class="en">Prices as of Dec 8, 2026</span><span class="es" lang="es">Precios al 8 de diciembre de 2026</span></span>
  </header>
@@ -218,6 +231,7 @@ footer .star{color:var(--gold)}
  <p><span class="star" aria-hidden="true">★</span> <span class="en">Prices and photos are from each store's own product page (Amazon, Walmart, Kpopsuperstore, Tesla), checked Dec 8, 2026. Prices and stock may change.</span><span class="es" lang="es">Precios y fotos tomados de la página de cada tienda (Amazon, Walmart, Kpopsuperstore, Tesla), revisados el 8 de diciembre de 2026. Los precios y la disponibilidad pueden cambiar.</span> <span class="star" aria-hidden="true">★</span></p>
  <p><span class="en">Merry Christmas! Thank you for the love. ❤</span><span class="es" lang="es">¡Feliz Navidad! Gracias por todo el cariño. ❤</span></p>
 </footer>
+<div class="lb" id="hoodie-lb" hidden><div class="lb-card" role="dialog" aria-modal="true" aria-labelledby="lb-color"><button type="button" class="lb-x" aria-label="Close / Cerrar">✕</button><img class="lb-img" data-color="black" src="images/hoodie_black.jpg" alt="Fear of God Essentials hoodie, Black" hidden><img class="lb-img" data-color="tan" src="images/hoodie_tan.jpg" alt="Fear of God Essentials hoodie, Tan / Beige (Essentials &#x27;Desert Sand&#x27;)" hidden><img class="lb-img" data-color="olive" src="images/hoodie_olive.jpg" alt="Fear of God Essentials hoodie, Olive green (Essentials &#x27;Olive&#x27;)" hidden><p class="lb-color" id="lb-color"><span data-color="black" hidden><span class="en">Black</span><span class="es" lang="es">Negro</span></span><span data-color="tan" hidden><span class="en">Tan / Beige (Essentials &#x27;Desert Sand&#x27;)</span><span class="es" lang="es">Beige / Canela (Essentials &#x27;Desert Sand&#x27;)</span></span><span data-color="olive" hidden><span class="en">Olive green (Essentials &#x27;Olive&#x27;)</span><span class="es" lang="es">Verde oliva (Essentials &#x27;Olive&#x27;)</span></span></p><p class="lb-size"><span class="en">Size M</span><span class="es" lang="es">Talla M</span></p></div></div>
 <script>
 (function(){
  var d=document.documentElement;
@@ -235,6 +249,19 @@ footer .star{color:var(--gold)}
    if(on&&chips[j].offsetParent){var p=chips[j].parentNode;p.scrollLeft=chips[j].offsetLeft-p.clientWidth/2+chips[j].clientWidth/2}}}
  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});
  upd();
+ // hoodie color dots -> photo popup
+ var lb=document.getElementById('hoodie-lb'),lastBtn=null;
+ if(lb){
+  function openLb(id,btn){lastBtn=btn;
+   var els=lb.querySelectorAll('[data-color]');
+   for(var i=0;i<els.length;i++){els[i].hidden=els[i].getAttribute('data-color')!==id}
+   lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.lb-x').focus()}
+  function closeLb(){lb.hidden=true;document.body.style.overflow='';if(lastBtn)lastBtn.focus()}
+  var sw=document.querySelectorAll('.swatch');
+  for(var k=0;k<sw.length;k++)sw[k].addEventListener('click',function(){openLb(this.getAttribute('data-color'),this)});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.lb-x'))closeLb()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)closeLb()});
+ }
 })();
 </script>
 </body>
