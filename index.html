@@ -76,6 +76,10 @@ nav.bar{position:sticky;top:0;z-index:20;margin:12px -16px 4px;padding:8px 10px 
 .letterlist li{position:relative;padding:9px 4px 9px 34px;border-bottom:1px dashed #e2d3b3;color:var(--ink);font-weight:700;font-size:1.15rem;line-height:1.35}
 .letterlist li:last-child{border-bottom:0}
 .letterlist li::before{content:"★";position:absolute;left:6px;top:9px;color:var(--red)}
+.explist{list-style:none;margin:0;padding:6px 18px;background:var(--cream);color:var(--ink);border-radius:24px;box-shadow:0 10px 26px rgba(0,0,0,.32)}
+.explist li{position:relative;padding:14px 4px 14px 34px;font-size:1.22rem;font-weight:800;border-bottom:1px solid #eadfc8}
+.explist li:last-child{border-bottom:0}
+.explist li::before{content:"★";position:absolute;left:4px;top:14px;color:var(--red)}
 .gifts-h{font-family:Georgia,serif;font-size:1.9rem;line-height:1.15;margin:30px 0 0;display:flex;gap:10px;align-items:center;justify-content:center;color:#fff}
 .card{scroll-margin-top:84px}
 footer{position:relative;z-index:2;text-align:center;padding:30px 18px 44px;color:#b9d3c6;font-size:.92rem}
@@ -95,12 +99,12 @@ footer .star{color:var(--gold)}
   </div>
   <div class="note letter">
    <p class="hi"><span class="en">Hi! Here's my Christmas list 🎄</span><span class="es" lang="es">¡Hola! Aquí está mi lista de Navidad 🎄</span></p>
-   <ul class="letterlist"><li><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></li><li><span class="en">Watch a movie</span><span class="es" lang="es">Ver una película</span></li><li><span class="en">Black hoodies</span><span class="es" lang="es">Sudaderas negras</span></li><li><span class="en">Black sweatpants or joggers</span><span class="es" lang="es">Pantalones deportivos negros</span></li><li><span class="en">Anime merch (Slime / Tensura)</span><span class="es" lang="es">Artículos de anime (Slime / Tensura)</span></li><li><span class="en">Steam or Google Play gift cards</span><span class="es" lang="es">Tarjetas de regalo de Steam o Google Play</span></li><li><span class="en">Cologne</span><span class="es" lang="es">Colonia</span></li><li><span class="en">Wireless earbuds</span><span class="es" lang="es">Audífonos inalámbricos</span></li><li><span class="en">Comfy socks</span><span class="es" lang="es">Calcetines cómodos</span></li><li><span class="en">Arsenal gear</span><span class="es" lang="es">Artículos del Arsenal</span></li><li><span class="en">Snacks and Monster energy drinks</span><span class="es" lang="es">Botanas y bebidas Monster</span></li></ul>
+   <ul class="letterlist"><li><span class="en">Black hoodies</span><span class="es" lang="es">Sudaderas negras</span></li><li><span class="en">Black sweatpants or joggers</span><span class="es" lang="es">Pantalones deportivos negros</span></li><li><span class="en">Anime merch (Slime / Tensura)</span><span class="es" lang="es">Artículos de anime (Slime / Tensura)</span></li><li><span class="en">Steam or Google Play gift cards</span><span class="es" lang="es">Tarjetas de regalo de Steam o Google Play</span></li><li><span class="en">Cologne</span><span class="es" lang="es">Colonia</span></li><li><span class="en">Wireless earbuds</span><span class="es" lang="es">Audífonos inalámbricos</span></li><li><span class="en">Comfy socks</span><span class="es" lang="es">Calcetines cómodos</span></li><li><span class="en">Arsenal gear</span><span class="es" lang="es">Artículos del Arsenal</span></li><li><span class="en">Snacks and Monster energy drinks</span><span class="es" lang="es">Botanas y bebidas Monster</span></li></ul>
   </div>
   <span class="asof"><span class="en">Prices as of Dec 8, 2026</span><span class="es" lang="es">Precios al 8 de diciembre de 2026</span></span>
  </header>
  <nav class="bar" aria-label="Categories / Categorías">
-  <div class="chips"><a class="chip" href="#newjeans" data-target="newjeans"><span aria-hidden="true">🐰</span> <span class="en">NewJeans</span><span class="es" lang="es">NewJeans</span></a><a class="chip" href="#arsenal" data-target="arsenal"><span aria-hidden="true">⚽</span> <span class="en">Arsenal</span><span class="es" lang="es">Arsenal</span></a><a class="chip" href="#gaming" data-target="gaming"><span aria-hidden="true">🎮</span> <span class="en">Gaming</span><span class="es" lang="es">Videojuegos</span></a><a class="chip" href="#fitness" data-target="fitness"><span aria-hidden="true">🏃</span> <span class="en">Home &amp; Fitness</span><span class="es" lang="es">Casa y ejercicio</span></a><a class="chip" href="#stuffers" data-target="stuffers"><span aria-hidden="true">🧦</span> <span class="en">Stocking Stuffer</span><span class="es" lang="es">Detalle para la media</span></a><a class="chip" href="#tesla" data-target="tesla"><span aria-hidden="true">🚗</span> <span class="en">Just for Fun</span><span class="es" lang="es">Diversión</span></a></div>
+  <div class="chips"><a class="chip" href="#newjeans" data-target="newjeans"><span aria-hidden="true">🐰</span> <span class="en">NewJeans</span><span class="es" lang="es">NewJeans</span></a><a class="chip" href="#arsenal" data-target="arsenal"><span aria-hidden="true">⚽</span> <span class="en">Arsenal</span><span class="es" lang="es">Arsenal</span></a><a class="chip" href="#gaming" data-target="gaming"><span aria-hidden="true">🎮</span> <span class="en">Gaming</span><span class="es" lang="es">Videojuegos</span></a><a class="chip" href="#fitness" data-target="fitness"><span aria-hidden="true">🏃</span> <span class="en">Home &amp; Fitness</span><span class="es" lang="es">Casa y ejercicio</span></a><a class="chip" href="#stuffers" data-target="stuffers"><span aria-hidden="true">🧦</span> <span class="en">Stocking Stuffer</span><span class="es" lang="es">Detalle para la media</span></a><a class="chip" href="#tesla" data-target="tesla"><span aria-hidden="true">🚗</span> <span class="en">Just for Fun</span><span class="es" lang="es">Diversión</span></a><a class="chip" href="#experiences" data-target="experiences"><span aria-hidden="true">🎯</span> <span class="en">Experiences</span><span class="es" lang="es">Experiencias</span></a></div>
   <div class="mini" role="group" aria-label="Language / Idioma"><button type="button" data-setlang="en" aria-pressed="true">EN</button><button type="button" data-setlang="es" aria-pressed="false">ES</button></div>
  </nav>
  <main>
@@ -211,6 +215,11 @@ footer .star{color:var(--gold)}
   </div>
 </article>
   </div>
+</section>
+<section class="cat" id="experiences">
+  <h2><span class="ico" aria-hidden="true">🎯</span> <span class="en">Experiences</span><span class="es" lang="es">Experiencias</span></h2>
+  <ul class="explist"><li><span class="en">Gun range day</span><span class="es" lang="es">Un día en el campo de tiro</span></li><li><span class="en">Watch a movie</span><span class="es" lang="es">Ver una película</span></li>
+  </ul>
 </section>
  </main>
 </div>
